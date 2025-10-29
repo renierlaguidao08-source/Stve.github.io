@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAPPY BIRTHDAY BOI</title>
+<style>
+  body {
+    background: linear-gradient(to bottom, #ffe4ec, #fff);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    }
+
+  h1 {
+    font-family: "Comic Sans MS", cursive;
+    color: #ff1493;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #ff66b2, 0 0 20px #ff1493;
+    animation: glow 1s infinite alternate;
+  }
+
+  @keyframes glow {
+    0% { text-shadow: 0 0 10px #ff66b2; }
+    100% { text-shadow: 0 0 20px #ff1493; }
+  }
+
+  .cake {
+    position: relative;
+    animation: bounce 2s infinite ease-in-out;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+
+  /* Cake layers */
+  .layer {
+    position: relative;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: inset 0 -10px rgba(0, 0, 0, 0.1);
+  }
+
+  .layer1 {
+    width: 260px;
+    height: 80px;
+    background: #ffb6c1;
+  }
+
+  .layer2 {
+    width: 200px;
+    height: 70px;
+    background: #ffc0cb;
+    top: -20px;
+  }
+
+  .layer3 {
+    width: 140px;
+    height: 60px;
+    background: #ff69b4;
+    top: -40px;
+  }
+
+  /* Icing Drips */
+  .icing {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 25px;
+    background: #fff;
+    border-radius: 10px 10px 20px 20px;
+    box-shadow: inset 0 -5px 0 #ffe4ec;
+  }
+
+  .drip {
+    position: absolute;
+    width: 15px;
+    height: 25px;
+    background: #fff;
+    border-radius: 50%;
+    animation: dripMove 3s infinite ease-in-out alternate;
+  }
+
+  .drip:nth-child(1) { left: 30px; animation-delay: 0.3s; }
+  .drip:nth-child(2) { left: 80px; animation-delay: 0.6s; }
+  .drip:nth-child(3) { left: 130px; animation-delay: 0.9s; }
+  .drip:nth-child(4) { left: 180px; animation-delay: 1.2s; }
+
+  @keyframes dripMove {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(5px); }
+  }
+
+  /* Candles */
+  .candles {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: space-between;
+    width: 120px;
+  }
+
+  .candle {
+    position: relative;
+    width: 10px;
+    height: 40px;
+    background: repeating-linear-gradient(to bottom, #fff, #fff 5px, #87ceeb 5px, #87ceeb 10px);
+    border-radius: 3px;
+  }
+
+  .flame {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 18px;
+    background: radial-gradient(circle, yellow 30%, orange 70%);
+    border-radius: 50%;
+    animation: flicker 0.3s infinite alternate;
+  }
+
+  @keyframes flicker {
+    0% { transform: translateX(-50%) scale(1); opacity: 0.9; }
+    100% { transform: translateX(-50%) scale(1.2); opacity: 0.7; }
+  }
+</style>
+</head>
+<body>
+
+<h1>🎉 Happy Birthday! 🎂</h1>
+
+<div class="cake">
+  <div class="layer layer1">
+    <div class="icing">
+      <div class="drip"></div>
+      <div class="drip"></div>
+      <div class="drip"></div>
+      <div class="drip"></div>
+    </div>
+  </div>
+
+  <div class="layer layer2">
+    <div class="icing">
+      <div class="drip"></div>
+      <div class="drip"></div>
+      <div class="drip"></div>
+      <div class="drip"></div>
+    </div>
+  </div>
+
+  <div class="layer layer3">
+    <div class="icing">
+      <div class="drip"></div>
+      <div class="drip"></div>
+      <div class="drip"></div>
+      <div class="drip"></div>
+    </div>
+
+    <div class="candles">
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+      <div class="candle"><div class="flame"></div></div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
